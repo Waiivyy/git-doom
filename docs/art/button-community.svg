@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="64" viewBox="0 0 420 64" role="img" aria-label="Join the community game">
+<title>Join the community game</title>
+<rect x="1" y="1" width="418" height="62" rx="12" fill="#1a1310" stroke="#f2552c" stroke-width="2"/>
+<rect x="4" y="4" width="412" height="2" rx="1" fill="#fff" opacity="0.25"/>
+<g fill="#f6e7cf"><circle cx="32" cy="26" r="6"/><path d="M21 44 a11 9 0 0 1 22 0 z"/><circle cx="46" cy="24" r="5" opacity="0.7"/><path d="M38 42 a9 8 0 0 1 18 0 z" opacity="0.7"/></g>
+<text x="235" y="40" text-anchor="middle" fill="#f6e7cf" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" letter-spacing="0.4">Join the community game</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380" height="64" viewBox="0 0 380 64" role="img" aria-label="Start your own game">
+<title>Start your own game</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a3d"/><stop offset="1" stop-color="#c2361b"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="378" height="62" rx="12" fill="url(#g)" stroke="#6b1e0e" stroke-width="2"/>
+<rect x="4" y="4" width="372" height="2" rx="1" fill="#fff" opacity="0.25"/>
+<path d="M30 20 L48 32 L30 44 Z" fill="#fff6ea"/>
+<text x="215" y="40" text-anchor="middle" fill="#fff6ea" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" letter-spacing="0.4">Start your own game</text>
+</svg>
