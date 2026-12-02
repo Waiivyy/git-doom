@@ -211,25 +211,33 @@ flowchart LR
 <details>
 <summary><b>Is this real Doom?</b></summary>
 <br>
+
 The engine is: it's the original game code from id Software's source release, through doomgeneric. The levels, monsters and art come from Freedoom[^freedoom], so no commercial game data is involved.
+
 </details>
 
 <details>
 <summary><b>Why does a move take half a minute?</b></summary>
 <br>
+
 GitHub needs a few seconds to start a runner and check out the code. Replaying your whole game and rendering the move takes well under a second of that.
+
 </details>
 
 <details>
 <summary><b>Can someone else play my game?</b></summary>
 <br>
+
 No. Only the person who opened the issue can move. Anyone else who comments gets one short note pointing them to their own game or the community game.
+
 </details>
 
 <details>
 <summary><b>What happens when I finish a map, or the whole episode?</b></summary>
 <br>
+
 You go straight to the next map with everything you were carrying. After the last map of an episode the next move starts the following episode, and beating all four closes the game with a well done.
+
 </details>
 
 <details>
@@ -247,7 +255,9 @@ python3 runner/play_local.py --moves "w3 a f"
 <details>
 <summary><b>What if I type something it doesn't understand?</b></summary>
 <br>
+
 Nothing happens to your game. The bot replies with the controls and you try again. Moves are checked against a short list of allowed commands and anything else is ignored.
+
 </details>
 
 ## Credits and license
