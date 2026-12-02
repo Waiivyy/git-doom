@@ -1,0 +1,33 @@
+name: Engine
+description: Restore or build the headless engine and fetch the Freedoom data.
+
+runs:
+  using: composite
+  steps:
+    - name: Restore engine
+      id: engine
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: build/doom-headless
+        key: engine-${{ runner.os }}-${{ hashFiles('engine/**', 'Makefile') }}
+
+    - name: Build engine
+      if: steps.engine.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        if [ ! -f /usr/include/zlib.h ]; then
+          sudo apt-get update -q && sudo apt-get install -y -q zlib1g-dev
+        fi
+        make -j"$(nproc)" engine
+
+    - name: Restore game data
+      id: wad
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: wad/freedoom1.wad
+        key: freedoom-${{ hashFiles('scripts/fetch-freedoom.sh') }}
+
+    - name: Fetch game data
+      if: steps.wad.outputs.cache-hit != 'true'
+      shell: bash
+      run: make wad

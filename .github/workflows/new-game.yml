@@ -1,0 +1,49 @@
+name: New game
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: game-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  start:
+    if: >-
+      (github.event.action == 'opened' &&
+       (contains(github.event.issue.labels.*.name, 'new-game') ||
+        contains(github.event.issue.labels.*.name, 'community-game'))) ||
+      (github.event.action == 'labeled' &&
+       (github.event.label.name == 'new-game' || github.event.label.name == 'community-game'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/engine
+
+      - name: Check out game data
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: games
+          path: data
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            ${{ contains(github.event.issue.labels.*.name, 'community-game') && '/community/' || format('/games/{0}/', github.event.issue.number) }}
+            /stats/
+
+      # The issue body is read from the API inside new_game.py, never here.
+      - name: Start game
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python3 runner/new_game.py --data data

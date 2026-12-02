@@ -1,0 +1,52 @@
+name: Play
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+# One run per game at a time. Pending runs can be replaced by newer ones,
+# which is fine: each run processes every comment it has not seen yet.
+concurrency:
+  group: game-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  move:
+    if: >-
+      !github.event.issue.pull_request &&
+      github.event.issue.state == 'open' &&
+      !github.event.issue.locked &&
+      github.event.comment.user.type != 'Bot' &&
+      (contains(github.event.issue.labels.*.name, 'new-game') ||
+       contains(github.event.issue.labels.*.name, 'community-game'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/engine
+
+      - name: Check out game data
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: games
+          path: data
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            ${{ contains(github.event.issue.labels.*.name, 'community-game') && '/community/' || format('/games/{0}/', github.event.issue.number) }}
+            /stats/
+
+      # Comment text is never passed to the shell; play.py reads it from the API.
+      - name: Play
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python3 runner/play.py --data data

@@ -1,0 +1,52 @@
+name: Housekeeping
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      squash:
+        description: Squash the games branch history now
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: housekeeping
+  cancel-in-progress: false
+
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check out game data
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: games
+          path: data
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /games/*/state.json
+            /community/state.json
+            /stats/
+
+      - name: Tidy up
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SQUASH: ${{ inputs.squash }}
+        run: |
+          if [ "$SQUASH" = "true" ]; then
+            python3 runner/housekeeping.py --data data --squash
+          else
+            python3 runner/housekeeping.py --data data
+          fi
