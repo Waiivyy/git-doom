@@ -1,0 +1,5 @@
+/build/
+/wad/*.wad
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,4 +1,7 @@
 //
+// Changed in December 2026 for git doom: small DG_HEADLESS changes so the
+// headless driver can run tics itself. See engine/README.md.
+//
 // Copyright(C) 1993-1996 Id Software, Inc.
 // Copyright(C) 1993-2008 Raven Software
 // Copyright(C) 2005-2014 Simon Howard
@@ -2042,6 +2045,10 @@ float M_GetFloatVariable(char *name)
 
 static char *GetDefaultConfigDir(void)
 {
+#ifdef DG_HEADLESS
+    // No config or savegame directory: every run starts from defaults.
+    return strdup("");
+#endif
     char *result = (char *)malloc(2);
     result[0] = '.';
     result[1] = '\0';

@@ -1,4 +1,7 @@
 //
+// Changed in December 2026 for git doom: small DG_HEADLESS changes so the
+// headless driver can run tics itself. See engine/README.md.
+//
 // Copyright(C) 1993-1996 Id Software, Inc.
 // Copyright(C) 2005-2014 Simon Howard
 //
@@ -437,7 +440,10 @@ void D_DoomLoop (void)
 
     main_loop_started = true;
 
+#ifndef DG_HEADLESS
+    // The headless driver runs tics itself with a fixed clock.
     TryRunTics();
+#endif
 
     I_SetWindowTitle(gamedescription);
     I_GraphicsCheckCommandLine();
@@ -455,7 +461,9 @@ void D_DoomLoop (void)
         wipegamestate = gamestate;
     }
 
+#ifndef DG_HEADLESS
     doomgeneric_Tick();
+#endif
 }
 
 

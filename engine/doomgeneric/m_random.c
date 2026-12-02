@@ -1,4 +1,7 @@
 //
+// Changed in December 2026 for git doom: small DG_HEADLESS changes so the
+// headless driver can run tics itself. See engine/README.md.
+//
 // Copyright(C) 1993-1996 Id Software, Inc.
 // Copyright(C) 2005-2014 Simon Howard
 //
@@ -59,7 +62,12 @@ int M_Random (void)
     return rndtable[rndindex];
 }
 
+// Starting offset into rndtable for the gameplay RNG. Zero keeps
+// vanilla behaviour; the headless driver sets it from the game seed.
+int prndseed = 0;
+
 void M_ClearRandom (void)
 {
-    rndindex = prndindex = 0;
+    rndindex = 0;
+    prndindex = prndseed & 0xff;
 }
