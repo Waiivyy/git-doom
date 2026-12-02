@@ -67,12 +67,12 @@ Open an issue and you get a frame. Comment `w3 a f` and you get the next one, pl
   <img src="docs/art/controls-light.svg" alt="Controls: q w e, a s d to move and turn, f to fire, u to use, . to wait, 1 to 7 for weapons, restart to start over" width="100%">
 </picture>
 
-| Command | Action | | Command | Action |
-|:-:|---|---|:-:|---|
-| <kbd>w</kbd> / <kbd>s</kbd> | forward / back | | <kbd>f</kbd> | fire |
-| <kbd>a</kbd> / <kbd>d</kbd> | turn left / right, 15° each | | <kbd>u</kbd> | use (doors, switches) |
-| <kbd>q</kbd> / <kbd>e</kbd> | strafe left / right | | <kbd>1</kbd> … <kbd>7</kbd> | switch weapon |
-| <kbd>.</kbd> | wait | | `restart` | start over (your own games) |
+| Command | Action | Command | Action |
+|:-:|---|:-:|---|
+| <kbd>w</kbd> / <kbd>s</kbd> | forward / back | <kbd>f</kbd> | fire |
+| <kbd>a</kbd> / <kbd>d</kbd> | turn left / right, 15° each | <kbd>u</kbd> | use (doors, switches) |
+| <kbd>q</kbd> / <kbd>e</kbd> | strafe left / right | <kbd>1</kbd> … <kbd>7</kbd> | switch weapon |
+| <kbd>.</kbd> | wait | `restart` | start over (your own games) |
 
 Each command lasts 7 game tics, which is 0.2 seconds of game time.[^tics]
 
