@@ -14,7 +14,7 @@ Open an issue and you get a frame. Comment `w3 a f` and you get the next one, pl
 
 ## Community game
 
-Everyone controls the same marine in the pinned [Community game](https://github.com/Waiivyy/git-doom/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-game) issue. Comment a move there and it joins the run, with your name on it below.
+Everyone controls the same marine in the pinned [Community game](https://github.com/Waiivyy/git-doom/issues/1) issue. Comment a move there and it joins the run, with your name on it below.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Waiivyy/git-doom/games/community/latest.png" alt="Latest frame of the community game" width="640">

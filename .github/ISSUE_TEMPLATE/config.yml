@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Community game
-    url: https://github.com/Waiivyy/git-doom/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-game
+    url: https://github.com/Waiivyy/git-doom/issues/1
     about: Everyone controls the same marine. Comment a move in the pinned issue.
