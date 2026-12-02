@@ -33,31 +33,38 @@
    "move": 3,
    "text": "w2 f3",
    "user": "Waiivyy"
+  },
+  {
+   "at": "2026-12-02T21:46:42Z",
+   "map": "E1M1",
+   "move": 4,
+   "text": "a3 f",
+   "user": "Waiivyy"
   }
  ],
  "issue": 1,
  "kind": "community",
- "last_comment_at": "2026-12-02T21:45:54Z",
- "last_comment_id": 7359747891,
+ "last_comment_at": "2026-12-02T21:46:42Z",
+ "last_comment_id": 7359766988,
  "last_move_by": {
-  "Waiivyy": "2026-12-02T21:19:33Z"
+  "Waiivyy": "2026-12-02T21:46:42Z"
  },
  "levels_completed": 0,
- "log": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaawwwwwwwwwwwwwwfffffffffffffffffffff",
- "moves": 3,
+ "log": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaawwwwwwwwwwwwwwfffffffffffffffffffffaaaaaaaaaaaaaaaaaaaaafffffff",
+ "moves": 4,
  "noted": [],
  "owner": null,
  "run": 1,
- "run_moves": 3,
- "seq": 4,
+ "run_moves": 4,
+ "seq": 5,
  "start": {
   "episode": 1,
   "map": 1
  },
  "status": {
-  "ammo": 53,
+  "ammo": 52,
   "ammo_all": {
-   "bullets": 53,
+   "bullets": 52,
    "cells": 0,
    "rockets": 0,
    "shells": 0
@@ -68,20 +75,20 @@
   "death_tic": -1,
   "episode": 1,
   "episode_complete": false,
-  "frame_hash": "66cac571379d871d",
+  "frame_hash": "86d9d1450c073821",
   "gamestate": "level",
-  "health": 96,
+  "health": 97,
   "kills": 1,
-  "level_items": 2,
+  "level_items": 3,
   "level_kills": 1,
   "level_monsters": 29,
   "level_secrets": 0,
   "levels_completed": 0,
   "map": 1,
   "map_name": "E1M1",
-  "tics": 91,
+  "tics": 119,
   "weapon": "pistol"
  },
- "updated_at": "2026-12-02T21:46:10Z",
+ "updated_at": "2026-12-02T21:46:54Z",
  "version": 1
 }
