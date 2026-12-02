@@ -70,6 +70,9 @@ class Game:
         game = cls(new_state(kind, issue, owner, config, now), game_dir, engine, links, rng)
         png = game._render_start()
         reply = replies.welcome(links, game.state, png)
+        if game.community:
+            # The README embeds the feed, so it should exist before the first move.
+            (game.dir / "feed.svg").write_text(stats.render_feed(game.state))
         game.save()
         return game, reply
 

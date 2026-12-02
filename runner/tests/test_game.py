@@ -29,6 +29,7 @@ class GameTest(unittest.TestCase):
         self.assertTrue((self.dir / "frames" / "00001.png").exists())
         self.assertTrue((self.dir / "state.json").exists())
         self.assertIn("frames/00001.png", welcome)
+        self.assertIn("**New game on E1M1** (Hurt me plenty).", welcome)
         self.assertIn("| `f` | fire |", welcome)
         self.assertEqual(engine.runs[0]["log"], "")
 
@@ -126,6 +127,7 @@ class GameTest(unittest.TestCase):
         engine = FakeEngine(lambda cfg, log: {"dead": "f" in log})
         game, welcome, _ = new_game(self.dir, engine, kind="community")
         self.assertIn("Community game", welcome)
+        self.assertIn("No moves yet", (self.dir / "feed.svg").read_text())
         res = game.process([comment(1, "restart", user="x")], T0)
         self.assertIn("only works in your own games", res.replies[0])
         res = game.process([comment(2, "f", user="x")], T0)

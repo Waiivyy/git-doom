@@ -76,7 +76,7 @@ def welcome(links: Links, state: dict, png: str) -> str:
             f"Comment a move and it joins the run, credited to you on the [README]({links.repo_url})."
         )
     else:
-        intro = f"**New game on {where}, {SKILLS[cfg['skill']]}.** This issue is your save slot."
+        intro = f"**New game on {where}** ({SKILLS[cfg['skill']]}). This issue is your save slot."
     return "\n\n".join([
         intro,
         frame(links, png),
