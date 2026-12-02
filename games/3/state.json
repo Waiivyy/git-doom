@@ -1,0 +1,65 @@
+{
+ "closed": true,
+ "config": {
+  "episode": 1,
+  "map": 1,
+  "seed": 163,
+  "skill": 5,
+  "tics_per_command": 7,
+  "turn": 390
+ },
+ "created_at": "2026-12-02T20:40:43Z",
+ "deaths": 1,
+ "finished": false,
+ "furthest": "E1M1",
+ "history": [],
+ "issue": 3,
+ "kind": "personal",
+ "last_comment_at": "2026-12-02T21:16:53Z",
+ "last_comment_id": 7359054793,
+ "last_move_by": {
+  "Waiivyy": "2026-12-02T21:16:49Z"
+ },
+ "levels_completed": 0,
+ "log": "wwwwwwwwwwwwwwwwwwwww",
+ "moves": 8,
+ "noted": [],
+ "owner": "Waiivyy",
+ "run": 2,
+ "run_moves": 1,
+ "seq": 10,
+ "start": {
+  "episode": 1,
+  "map": 1
+ },
+ "status": {
+  "ammo": 50,
+  "ammo_all": {
+   "bullets": 50,
+   "cells": 0,
+   "rockets": 0,
+   "shells": 0
+  },
+  "armor": 0,
+  "completions": [],
+  "dead": false,
+  "death_tic": -1,
+  "episode": 1,
+  "episode_complete": false,
+  "frame_hash": "72f619fc396a217f",
+  "gamestate": "level",
+  "health": 100,
+  "kills": 0,
+  "level_items": 0,
+  "level_kills": 0,
+  "level_monsters": 46,
+  "level_secrets": 0,
+  "levels_completed": 0,
+  "map": 1,
+  "map_name": "E1M1",
+  "tics": 21,
+  "weapon": "pistol"
+ },
+ "updated_at": "2026-12-02T21:17:09Z",
+ "version": 1
+}

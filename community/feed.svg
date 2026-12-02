@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" role="img" aria-label="Recent community moves">
+<title>Recent community moves</title>
+<rect width="840" height="164" rx="10" fill="#120d0b"/>
+<rect x="1" y="1" width="838" height="162" rx="9" fill="none" stroke="#3a2a22"/>
+<text x="20" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#e8d5b5" font-weight="700">LAST 10 MOVES</text>
+<text x="820" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c7766" text-anchor="end">3 moves so far</text>
+<rect x="12" y="56" width="816" height="30" rx="4" fill="#1a1310"/>
+<text x="24" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8c7766">#3</text>
+<text x="110" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e8d5b5">Waiivyy</text>
+<text x="370" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#f2552c">w2 f3</text>
+<text x="640" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#b9a48f">E1M1</text>
+<text x="816" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8c7766" text-anchor="end">02 Dec 21:19 UTC</text>
+<text x="24" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8c7766">#2</text>
+<text x="110" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e8d5b5">Waiivyy</text>
+<text x="370" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#f2552c">w4 a</text>
+<text x="640" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#b9a48f">E1M1</text>
+<text x="816" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8c7766" text-anchor="end">02 Dec 21:19 UTC</text>
+<rect x="12" y="116" width="816" height="30" rx="4" fill="#1a1310"/>
+<text x="24" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8c7766">#1</text>
+<text x="110" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e8d5b5">Waiivyy</text>
+<text x="370" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#f2552c">w3</text>
+<text x="640" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#b9a48f">E1M1</text>
+<text x="816" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8c7766" text-anchor="end">02 Dec 21:19 UTC</text>
+</svg>
