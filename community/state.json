@@ -1,0 +1,115 @@
+{
+ "closed": false,
+ "config": {
+  "episode": 1,
+  "map": 1,
+  "seed": 138,
+  "skill": 3,
+  "tics_per_command": 7,
+  "turn": 390
+ },
+ "created_at": "2026-12-02T17:06:26Z",
+ "deaths": 0,
+ "finished": false,
+ "furthest": "E1M1",
+ "history": [
+  {
+   "at": "2026-12-02T21:19:05Z",
+   "map": "E1M1",
+   "move": 1,
+   "text": "w3",
+   "user": "Waiivyy"
+  },
+  {
+   "at": "2026-12-02T21:19:20Z",
+   "map": "E1M1",
+   "move": 2,
+   "text": "w4 a",
+   "user": "Waiivyy"
+  },
+  {
+   "at": "2026-12-02T21:19:33Z",
+   "map": "E1M1",
+   "move": 3,
+   "text": "w2 f3",
+   "user": "Waiivyy"
+  },
+  {
+   "at": "2026-12-02T21:46:42Z",
+   "map": "E1M1",
+   "move": 4,
+   "text": "a3 f",
+   "user": "Waiivyy"
+  },
+  {
+   "at": "2026-12-02T21:47:15Z",
+   "map": "E1M1",
+   "move": 5,
+   "text": "f",
+   "user": "Waiivyy"
+  },
+  {
+   "at": "2026-12-02T21:47:45Z",
+   "map": "E1M1",
+   "move": 6,
+   "text": "f",
+   "user": "Waiivyy"
+  },
+  {
+   "at": "2026-12-02T21:48:50Z",
+   "map": "E1M1",
+   "move": 7,
+   "text": "w",
+   "user": "Waiivyy"
+  }
+ ],
+ "issue": 1,
+ "kind": "community",
+ "last_comment_at": "2026-12-02T21:48:50Z",
+ "last_comment_id": 7359817722,
+ "last_move_by": {
+  "Waiivyy": "2026-12-02T21:48:50Z"
+ },
+ "levels_completed": 0,
+ "log": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwaaaaaaawwwwwwwwwwwwwwfffffffffffffffffffffaaaaaaaaaaaaaaaaaaaaafffffffffffffffffffffwwwwwww",
+ "moves": 7,
+ "noted": [],
+ "owner": null,
+ "run": 1,
+ "run_moves": 7,
+ "seq": 8,
+ "start": {
+  "episode": 1,
+  "map": 1
+ },
+ "status": {
+  "ammo": 51,
+  "ammo_all": {
+   "bullets": 51,
+   "cells": 0,
+   "rockets": 0,
+   "shells": 0
+  },
+  "armor": 0,
+  "completions": [],
+  "dead": false,
+  "death_tic": -1,
+  "episode": 1,
+  "episode_complete": false,
+  "frame_hash": "36b6055a7915b573",
+  "gamestate": "level",
+  "health": 97,
+  "kills": 2,
+  "level_items": 3,
+  "level_kills": 2,
+  "level_monsters": 29,
+  "level_secrets": 0,
+  "levels_completed": 0,
+  "map": 1,
+  "map_name": "E1M1",
+  "tics": 140,
+  "weapon": "pistol"
+ },
+ "updated_at": "2026-12-02T21:49:05Z",
+ "version": 1
+}
